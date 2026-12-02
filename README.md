@@ -2,11 +2,9 @@
 
 An exploratory clustering workflow that compares K-Means, hierarchical clustering, and DBSCAN using both MinMaxScaler and StandardScaler. It includes data preparation, cluster-count analysis, PCA visualizations, and DBSCAN parameter tuning.
 
-## Privacy
+## Dataset
 
-The source dataset contains real customer records and is intentionally excluded from this repository. Notebook outputs have been cleared. The `.gitignore` excludes the source CSV and customer-level cluster exports; do not commit real records or an executed notebook containing them.
-
-To run the notebook, place an authorized local copy of `customer_data.csv` beside it.
+The repository includes `customer_data.csv`, a synthetic dataset confirmed by the project owner. Notebook outputs are cleared, and generated customer-level cluster exports remain ignored by Git.
 
 ## Run locally
 
@@ -19,7 +17,7 @@ python -m pip install -r requirements.txt
 jupyter notebook customer_segmentation.ipynb
 ```
 
-Run the cells from top to bottom. If the local dataset is missing, the notebook stops with instructions instead of relying on a Kaggle or machine-specific path.
+Run the cells from top to bottom from the repository root. The notebook reads the included CSV using a relative path.
 
 ## Methods
 

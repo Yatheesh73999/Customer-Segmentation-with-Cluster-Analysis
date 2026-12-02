@@ -5,5 +5,6 @@ __pycache__/
 .ipynb_checkpoints/
 artifacts/
 customer_data*.csv
+!customer_data.csv
 *cluster*.csv
 *segment*.csv
