@@ -1,0 +1,9 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+artifacts/
+customer_data*.csv
+*cluster*.csv
+*segment*.csv
